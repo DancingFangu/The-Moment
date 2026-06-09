@@ -1,0 +1,10 @@
+# Sample chat input for V1.
+# Replace this file with exported chat text when testing locally.
+
+大家好，学生骨干述职评议会将于6月12日16:20在北1-112举行。
+
+请各位负责人于6月8日24:00前填写个人信息表，并发送至邮箱hr@zjusu.com。
+
+请大家于6月10日24:00前提交述职PPT。
+
+我已经把个人信息表发过去了。

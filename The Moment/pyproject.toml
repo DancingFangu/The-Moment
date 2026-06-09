@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "the-moment"
+version = "0.1.0"
+description = "A local-first AI secretary that extracts structured tasks from chat history."
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+moment = "moment.main:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.setuptools]
+packages = ["moment"]

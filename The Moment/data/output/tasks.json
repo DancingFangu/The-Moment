@@ -1,0 +1,20 @@
+[
+  {
+    "task": "Fill out the personal information form and send it to hr@zjusu.com",
+    "deadline": "2023-06-08T24:00:00",
+    "priority": "medium",
+    "completed": true,
+    "source": "请各位负责人于6月8日24:00前填写个人信息表，并发送至邮箱hr@zjusu.com。",
+    "evidence": "请各位负责人于6月8日24:00前填写个人信息表，并发送至邮箱hr@zjusu.com。",
+    "confidence": 1.0
+  },
+  {
+    "task": "Submit the述职PPT",
+    "deadline": "2023-06-10T24:00:00",
+    "priority": "medium",
+    "completed": null,
+    "source": "请大家于6月10日24:00前提交述职PPT。",
+    "evidence": "请大家于6月10日24:00前提交述职PPT。",
+    "confidence": 1.0
+  }
+]

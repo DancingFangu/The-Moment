@@ -1,0 +1,5 @@
+Metadata-Version: 2.4
+Name: the-moment
+Version: 0.1.0
+Summary: A local-first AI secretary that extracts structured tasks from chat history.
+Requires-Python: >=3.11
